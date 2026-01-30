@@ -1,4 +1,4 @@
-# 📇 ContactList
+# 📇 Lista de contatos
 
 Uma aplicação web desenvolvida com **React**, **TypeScript** e **Redux** para gerenciar uma lista de contatos.  
 Com ela, é possível **adicionar, editar e remover contatos**, com persistência local via **localStorage**.
@@ -6,7 +6,7 @@ Com ela, é possível **adicionar, editar e remover contatos**, com persistênci
 ---
 
 ## 🔍 Visão Geral
-O **ContactList** é uma aplicação **SPA** simples e eficiente para controle de contatos, criada com foco em:
+A **Lista de contatos** é uma aplicação **SPA** simples e eficiente para controle de contatos, criada com foco em:
 - Organização de código
 - Componentização
 - Boas práticas com o ecossistema moderno do React
